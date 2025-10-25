@@ -20,4 +20,8 @@
 * 用户名/密码 设置为空
 
 ## 执行
+
 * python3 KodiBatchWatched.py
+*
+
+<img width="560" height="383" alt="1" src="https://github.com/user-attachments/assets/459d9f66-9598-4300-a489-7f45fe762abc" />
